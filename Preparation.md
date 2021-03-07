@@ -1,6 +1,6 @@
 In the preparation phase, we were expected to create the product backlog, to make a storyboard, and to generate UML for the application. We were also expected to properly utilize our tools such as Github projects.
 
 1. [Product Backlog](https://github.com/MdderUofA/Lab-Net/issues)
-2. Storyboard
-3. UML
+2. [Storyboard](https://github.com/MdderUofA/Lab-Net/blob/main/StoryBoard_Final.pdf)
+3. [UML](https://github.com/MdderUofA/Lab-Net/blob/main/UMLProj2.pdf)
 4. [Tool use](https://github.com/MdderUofA/Lab-Net/projects/1)
