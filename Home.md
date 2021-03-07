@@ -14,4 +14,4 @@
 Lab-Net is a university project for CMPUT 301 at the University of Alberta in the winter 2021 semester. This project is designed to help students learn what it is like to work together in a team using proper software to make a working application. Lab-Net is an open source distributed testing software meant to help researchers around the world quickly gather data from volunteer experimenters worldwide. Lab-Net contains features for Q&A, geolocation restrictions, and statistical analysis.
 
 ## Project Deliverables
-Preparation
+[Preparation](https://github.com/MdderUofA/Lab-Net/wiki/Preparation)
