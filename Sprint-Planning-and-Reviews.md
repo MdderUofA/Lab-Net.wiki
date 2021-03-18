@@ -20,33 +20,21 @@ As an owner or experimenter, I want a profile with a unique username and my cont
 As an owner or experimenter, I want to edit the contact information in my profile.
 * Write test cases for Homepage, User, User Profile.
 
-
-### Dhaval Bhatia
+### Qasim Muhammad Akhtar
 
 Backend for:
-* `US 01.02.01`
-As an owner, I want to unpublish an experiment. 
-* `US 01.03.01`
-As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
-* `US 01.04.01`
-As an owner or experimenter, I want to subscribe to an experiment to participate in it. 
-* `US 01.05.01`
-As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
-* `US 01.06.01`
-As an owner or experimenter, I want to see histograms of the results of trials.
-* `US 01.07.01`
-As an owner or experimenter, I want to see plots of the results of trials over time.
-* `US 01.08.01`
-As an owner, I want to ignore certain experimenters' results.
-* `US 01.09.01`
-As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials.
-* `US 06.03.01`
-As an experimenter, I want to be warned about geo-location trials.
-* `US 06.04.01`
-As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.
+* `US 01.01.01`
+As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. 
+* `US 04.01.01`
+As an owner or experimenter, I want a profile with a unique username and my contact information.
+* `US 04.02.01`
+As an owner or experimenter, I want to edit the contact information in my profile.
+* Add Users to Firestore database and retrieve information.
+* `US 06.01.01`
+As an owner, I want to specify a Geo-location is required or not for trials.
+* `US 06.02.01`
+As an experimenter, I want to add Geo-location to experimental trials that need it.
 
-
-	
 ### Gurjog Singh
 
 Frontend for:
@@ -71,6 +59,29 @@ As an experimenter, I want to be warned about geo-location trials.
 * `US 06.04.01`
 As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.
 
+### Dhaval Bhatia
+
+Backend for:
+* `US 01.02.01`
+As an owner, I want to unpublish an experiment. 
+* `US 01.03.01`
+As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
+* `US 01.04.01`
+As an owner or experimenter, I want to subscribe to an experiment to participate in it. 
+* `US 01.05.01`
+As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
+* `US 01.06.01`
+As an owner or experimenter, I want to see histograms of the results of trials.
+* `US 01.07.01`
+As an owner or experimenter, I want to see plots of the results of trials over time.
+* `US 01.08.01`
+As an owner, I want to ignore certain experimenters' results.
+* `US 01.09.01`
+As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials.
+* `US 06.03.01`
+As an experimenter, I want to be warned about geo-location trials.
+* `US 06.04.01`
+As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.
 	
 ### Marcus Der
 
@@ -91,23 +102,7 @@ As an owner or experimenter, I want to retrieve and show the profile of a presen
 As an experimenter, I want to specify a keyword, and search for all experiments that are available.
 * `US 05.02.01`
 As an experimenter, I want search results to show each experiment with its description, owner username, and status.
-
-	
-### Qasim Muhammad Akhtar
-Backend for:
-* `US 01.01.01`
-As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. 
-* `US 04.01.01`
-As an owner or experimenter, I want a profile with a unique username and my contact information.
-* `US 04.02.01`
-As an owner or experimenter, I want to edit the contact information in my profile.
-* Add Users to Firestore database and retrieve information.
-* `US 06.01.01`
-As an owner, I want to specify a Geo-location is required or not for trials.
-* `US 06.02.01`
-As an experimenter, I want to add Geo-location to experimental trials that need it.
-
-	
+		
 ### Aryan Kalwani
 
 Backend for:
