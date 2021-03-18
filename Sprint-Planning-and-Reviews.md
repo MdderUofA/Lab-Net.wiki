@@ -18,7 +18,7 @@ As an owner, I want to publish an experiment with a description, a region, and a
 As an owner or experimenter, I want a profile with a unique username and my contact information.
 * `US 04.02.01`
 As an owner or experimenter, I want to edit the contact information in my profile.
-* Write test cases for Homepage, User, User Profile.
+
 
 ### Qasim Muhammad Akhtar
 
