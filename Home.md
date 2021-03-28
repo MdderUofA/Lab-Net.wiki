@@ -17,3 +17,5 @@ Lab-Net is a university project for CMPUT 301 at the University of Alberta in th
 [Part 2: Preparation](https://github.com/MdderUofA/Lab-Net/wiki/Part-2:-Preparation)
 
 [Part 3: Half-Way Checkpoint](https://github.com/MdderUofA/Lab-Net/wiki/Part-3:-Half-way-Checkpoint)
+
+[Part 4: Final](https://github.com/MdderUofA/Lab-Net/wiki/Part-4:-Final)
